@@ -43,7 +43,7 @@ export default function HomePage() {
           My Recipe Journal
         </h1>
         <p className="text-brown-muted text-lg" style={{ fontFamily: 'var(--font-lora), Georgia, serif' }}>
-          A little collection of kitchen adventures
+          I hate cooking
         </p>
         <div className="mt-5 mx-auto w-24 h-px bg-gold opacity-40" />
       </header>
