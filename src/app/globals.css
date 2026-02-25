@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-parchment: #fffdf5;
+  --color-parchment-dark: #f5ede0;
+  --color-brown: #3d2b1a;
+  --color-brown-light: #6b4c30;
+  --color-brown-muted: #8c6e52;
+  --color-gold: #c17f3b;
+  --color-gold-light: #d9a05a;
+  --color-gold-pale: #f0dbb8;
+}
+
+/* Thin warm scrollbar for modal */
+.journal-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-gold-pale) var(--color-parchment-dark);
+}
+.journal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.journal-scroll::-webkit-scrollbar-track {
+  background: var(--color-parchment-dark);
+}
+.journal-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-gold-pale);
+  border-radius: 3px;
+}
+
+/* Focus ring in gold */
+*:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Modal animations (referenced by inline styles in RecipeModal) */
+@keyframes backdropFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes modalSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.45; }
+}
+
+/* Recipe card paper texture — faint ruled lines */
+.card-texture {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 27px,
+      rgba(193, 127, 59, 0.08) 28px
+    );
+}
+
+/* Red-margin line on the left of cards */
+.card-margin-line {
+  border-left: 2px solid rgba(193, 127, 59, 0.3);
+}
